@@ -223,7 +223,7 @@ Review material prepared for adjudication (raw frame │ colour mask │ overlay
 
 | Field | Value |
 |---|---|
-| Reviewer (name, role) | Egor Minsky — Clinical Lead (RC) |
+| Reviewer (name, role) | Egor Golovko — Clinical Lead (RC). Surname corrected on 2026-12-27 by the project owner; first recorded as "Minsky" by mistake |
 | Date of review | 2026-09-01 |
 | Frames reviewed | the four listed above (`01_`, `02_`, `03_`, `ws5_01_`) |
 | Verdict | Mapping confirmed correct ("да, всё верно") |
