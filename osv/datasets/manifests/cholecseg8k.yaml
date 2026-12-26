@@ -73,7 +73,7 @@ expected_file_count: 8080  # annotated source frames; mask variants add further 
 # ---------------------------------------------------------------------------
 class_mapping:
   status: APPROVED
-  approved_by: "Egor Minsky — Clinical Lead (RC)"
+  approved_by: "Egor Golovko — Clinical Lead (RC)"  # surname corrected 2026-12-27, was "Minsky"
   approved_on: 2026-09-01
   recorded_by: >
     Relayed by the project owner in the working session, not entered first-hand
