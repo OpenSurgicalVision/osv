@@ -17,3 +17,11 @@ Mandatory sections:
 Cards:
 - [M5 surgical desmoking baselines](m5-desmoke.md): residual U-Net, Pix2Pix, SRGAN. Not released (INCOMPLETE under R-25).
 - [M1 instrument segmentation, synthetic against real labels](m1-synthetic.md): DeepLabV3-ResNet50, RFC 0001 arms A, B and C. Not released; H1 rejected.
+- [Cholecystectomy scenes, synthetic frames only, turn 15](synth-loop-t15.md): DeepLabV3-ResNet50. Prepared, not released yet.
+
+## How to release
+
+1. Write the card here and describe the release in `releases/<name>.yaml`: repository, licence, checkpoints and their sha256.
+2. Pack it: `uv run --with safetensors scripts/release_hf.py build releases/<name>.yaml --weights-root <dir> --out <dir>`. It stops if a hash, the licence, the disclaimer or a section is wrong.
+3. A person runs the upload command it prints. The tool never uploads.
+4. Check the result with `scripts/release_hf.py verify <folder>`. `scripts/release_hf.py status` lists what is described but not published.

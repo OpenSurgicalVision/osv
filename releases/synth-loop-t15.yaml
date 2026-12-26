@@ -1,0 +1,17 @@
+# One release to the Hugging Face Hub. scripts/release_hf.py builds the folder and checks it;
+# a person uploads it. Paths under `checkpoints` are relative to --weights-root.
+repo_id: opensurgicalvision/deeplabv3-resnet50-cholec-synth-t15
+repo_type: model
+license: cc-by-nc-sa-4.0
+card: docs/model-cards/synth-loop-t15.md
+num_classes: 13
+checkpoints:
+  - path: outputs/loop_s2r/iter_015/s2r_s1337/runs/best_1f0e57be3820f096.pt
+    sha256: 35973020a1883383a462fbce9e78f2b23881a6bb98f013b80109d96956148c91
+    as: seed1337.safetensors
+  - path: outputs/loop_s2r/iter_015/s2r_s1338/runs/best_a95bee58325215e4.pt
+    sha256: 05526654d91c9ee3a3c63c0a0ceb48d0f4e0477741530bd98fdfbd463a8cc784
+    as: seed1338.safetensors
+  - path: outputs/loop_s2r/iter_015/s2r_s1339/runs/best_1731d013bc5fbbd8.pt
+    sha256: 58ca9a5b949779bf325c4bf57dbbcda2b774339f3f2b562fd0cd8cf4d5333301
+    as: seed1339.safetensors
