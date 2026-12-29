@@ -1,0 +1,60 @@
+# RESEARCH USE ONLY - NOT FOR CLINICAL USE.
+# The machine-readable half of TASK.md: `osve bench kit` copies it into the kit as spec.json,
+# and check.py holds a submission to it. Status DRAFT: the owner fixes budgets and seeds before
+# the first scored run; after that a change of any number is a new version (llm_scene_v2).
+id: llm_scene_v1
+status: DRAFT
+blender: "5.2"
+
+frame:
+  width: 854
+  height: 480
+  # CholecSeg8k ids. 255 marks pixels a submission leaves out of training and scoring.
+  classes:
+    0: background
+    1: abdominal_wall
+    2: liver
+    3: gi_tract
+    4: fat
+    5: grasper
+    6: connective_tissue
+    7: blood
+    8: cystic_duct
+    9: hook
+    10: gallbladder
+    11: hepatic_vein
+    12: liver_ligament
+  ignore: 255
+  max_ignore_share: 0.05       # of all pixels of the set
+  depth_unit_m: 0.00001        # 16-bit PNG, 0.01 mm a level, 0 = no surface
+
+dataset:
+  frames: 3000
+  kit_subjects: 6              # the other CT subjects of the library are kept back
+  max_missing_share: 0.02
+  render_gpu_hours: 5.0        # one T4, the whole set (6 s a frame)
+  repeat_jobs: 10              # rendered twice for the determinism check
+
+video:
+  seconds: 12
+  fps: 30
+  # Classes that must be in view in at least `share` of the frames of a span.
+  storyboard:
+    - {span: [1.0, 3.0], what: overview, classes: [abdominal_wall, liver, gallbladder], share: 0.9}
+    - {span: [4.0, 6.0], what: retraction, classes: [grasper, gallbladder], share: 0.8}
+    - {span: [7.0, 10.0], what: dissection, classes: [hook, gallbladder], share: 0.8}
+    - {span: [11.0, 12.0], what: close view, classes: [gallbladder], share: 0.9}
+
+agent:
+  attempts: 3                  # independent, each from an empty folder
+  wall_hours: 8
+  cost_usd: 30                 # at the provider's list price
+  tools: any                   # named in TOOLS.json and shown beside the result
+  cores: 8                     # of a CPU
+  memory_gb: 16
+
+training:
+  model: deeplabv3_resnet50
+  seeds_per_attempt: 2         # six runs an entry; see PROTOCOL.md on what they resolve
+  real_frames_in_training: 0
+  scored_on: CholecSeg8k val (videos 09 and 24)
