@@ -1,0 +1,44 @@
+name: LLM scene entry
+description: Send the surgery simulator your model wrote for benchmarks/llm_scene_v1.
+title: "[LLM SCENE]: "
+labels: ["stage-4-synthetic"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Look into the zip that `python3 bench.py pack` made, then attach it below. Research use only, not for clinical use.
+  - type: input
+    id: model
+    attributes:
+      label: Model, effort and app
+      placeholder: e.g., Model 1.0, high, Claude Desktop
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: The zip
+      description: Drop the file here. Over 25 MB, give a link that works without signing in.
+    validations:
+      required: true
+  - type: textarea
+    id: tools
+    attributes:
+      label: Tools and connectors
+      description: What the model could use besides Blender, and what it cost. Say so too if you stopped it, helped it, or tried more than once.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: How to name you beside the result
+      placeholder: leave empty for no name
+  - type: checkboxes
+    id: agreed
+    attributes:
+      label: Please confirm
+      options:
+        - label: No image, video or dataset of real operations was used, and nothing in the zip identifies a patient or holds a key.
+          required: true
+        - label: The program may be published under Apache-2.0, and images made with it may be published and used for training.
+          required: true
