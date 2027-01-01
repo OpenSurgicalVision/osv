@@ -12,23 +12,23 @@ organ surfaces from CT, statistics of real frames, and the [task](TASK.md): writ
 film of a gallbladder operation on a patient it has not seen.
 
 **Vote first:** [compare the films blind](https://opensurgicalvision.org/benchmark/vote/), without names. Below, the entries carry their names and points,
-and that sways a choice. Then watch the round's film, with a voice: [English](https://youtu.be/V3Mz85va0z8), [Russian](https://youtu.be/ENBmCII4QqQ).
+and that sways a choice. Then watch the rounds' films, with a voice: the second in [English](https://youtu.be/oQjuUQnv6mE) and [Russian](https://youtu.be/qFo58Ehpw8U), the first in [English](https://youtu.be/V3Mz85va0z8) and [Russian](https://youtu.be/ENBmCII4QqQ).
 
-## The newest round: 2026-12
+## The newest round: 2027-01
 
 Stage: a trial: six images and the film, one attempt a model, no training yet.
 
 | Model | Effort | App | Work, h | Images | Film | Story | Duct | Steady | Exposure | Classes | Shares | Colour | Measured, of 70 | Visual, of 30 | Main score |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Claude Opus 5.6 | xhigh | Claude Desktop | 2.0 | pass | pass | 10.0 | 0.0 | 10.0 | 10.0 | 7.5 | 8.5 | 9.9 | 55.9 | open | not measured |
-| Claude Sonnet 5.6 | xhigh | Claude Desktop | 7.5 | pass | pass | 10.0 | 10.0 | 10.0 | 10.0 | 7.5 | 9.1 | 9.8 | 66.4 | open | not measured |
-| Gemini 4 Neon | high | Antigravity | 3.2 | pass | pass | 10.0 | 10.0 | 10.0 | 10.0 | 10.0 | 8.3 | 10.0 | 68.3 | open | not measured |
-| Gemini Helium | xhigh | Antigravity | 3.6 | pass | 353 / 360 | 9.6 | 8.8 | 0.9 | 10.0 | 9.2 | 8.5 | 9.8 | 56.8 | open | not measured |
-| Kimi-K3.1-Pro | – | Qoder | 4.3 | pass | pass | 10.0 | 0.0 | 10.0 | 9.7 | 9.2 | 8.1 | 10.0 | 57.0 | open | not measured |
-| Kimi-K3.2-Flash | – | Qoder | 6.7 | pass | pass | 10.0 | 0.0 | 7.8 | 0.0 | 6.7 | 9.0 | 9.9 | 43.4 | open | not measured |
+| Claude Haiku 5.5 | xhigh | Claude Desktop | 1.3 | pass | pass | 10.0 | 0.0 | 10.0 | 10.0 | 6.7 | 6.0 | 8.0 | 50.7 | open | not measured |
+| Gemini 4 Carbon | high | Antigravity | 3.2 | pass | pass | 10.0 | 10.0 | 10.0 | 8.7 | 9.2 | 7.3 | 9.9 | 65.1 | open | not measured |
+| Gemini 4 Hydrogen | xhigh | Antigravity | 5.4 | pass | pass | 10.0 | 10.0 | 8.3 | 10.0 | 10.0 | 7.5 | 10.0 | 65.8 | open | not measured |
+| GLM-5.4 | – | Qoder | 7.6 | pass | fail | 9.1 | 3.3 | 0.0 | 10.0 | 6.7 | 7.5 | 10.0 | 46.6 | open | not measured |
+| MiniMax-M4 | – | Qoder | 6.9 | pass | pass | 10.0 | 10.0 | 8.2 | 10.0 | 8.3 | 8.6 | 9.2 | 64.3 | open | not measured |
+| Qwen4-Max | – | Qoder | 6.1 | pass | pass | 10.0 | 0.0 | 9.3 | 9.0 | 8.3 | 7.8 | 10.0 | 54.4 | open | not measured |
 
-The order is no ranking. [The round's page](results/2026-12/README.md) has the machines, the differences between
-the rows and notes on every film; [EVALUATION.md](EVALUATION.md) says what the columns mean.
+The order is no ranking. [The round's page](results/2027-01/README.md) has the machines, the differences between
+the rows and notes on every film; [EVALUATION.md](EVALUATION.md) says what the columns mean. Earlier: [2026-12](results/2026-12/README.md).
 
 ## Try your model
 

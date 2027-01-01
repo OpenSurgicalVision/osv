@@ -48,7 +48,11 @@ in `remark`. `--video-hours` gives a film more time.
 
 Copy the last `round.yaml`, change `id`, `date`, `title` and the entries. Per entry: the exact name, effort and app, which text of the
 task it had, hours of work, where it was rendered, a `remark` for everything that sets it apart from the other rows. Keep one entry of an earlier
-round in: its card must come out as before. The order is by maker and name, not by result.
+round in, with `again: true`: its card must come out as before, and it is not shown in the film, on the page or in the vote. The order is by maker and name, not by result.
+
+An attempt that the provider broke off is repeated, and both stay in the round. The attempt that ran to its end is the model's row, whichever has
+more points; the broken one gets `cut: ID-OF-THE-FULL-ONE` and is told of under the table, with its points. Decided on 2027-01-01, before the first
+such repeat was judged. An attempt that ended by itself is never repeated because its result is poor.
 
 ## 5. Measure
 

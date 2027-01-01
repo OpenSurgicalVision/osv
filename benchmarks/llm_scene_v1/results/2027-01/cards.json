@@ -1,0 +1,862 @@
+{
+ "round": "2027-01",
+ "version": "card_v1",
+ "entries": {
+  "claude-haiku-5-5-xhigh-1": {
+   "admission": {
+    "images": true,
+    "film": true,
+    "film_errors": [],
+    "film_frames": [
+     360,
+     360
+    ]
+   },
+   "seconds_an_image": 1.0,
+   "film_minutes": 4.0,
+   "version": "card_v1",
+   "points": {
+    "story": 10.0,
+    "duct": 0.0,
+    "steady": 10.0,
+    "exposure": 10.0,
+    "classes": 6.7,
+    "shares": 6.0,
+    "colour": 8.0
+   },
+   "sum": 50.7,
+   "of": 70,
+   "measured": {
+    "stills": {
+     "images": 6,
+     "classes": [
+      "abdominal_wall",
+      "fat",
+      "gallbladder",
+      "gi_tract",
+      "grasper",
+      "liver",
+      "liver_ligament"
+     ],
+     "duct_images": 0,
+     "share": {
+      "abdominal_wall": 0.4698,
+      "liver": 0.2225,
+      "gi_tract": 0.0086,
+      "fat": 0.0047,
+      "grasper": 0.0068,
+      "connective_tissue": 0.0,
+      "blood": 0.0,
+      "cystic_duct": 0.0,
+      "hook": 0.0,
+      "gallbladder": 0.0138,
+      "hepatic_vein": 0.0,
+      "liver_ligament": 0.0015
+     },
+     "shares_off": 0.402,
+     "colour_distance": {
+      "abdominal_wall": 15.9,
+      "liver": 9.0,
+      "gi_tract": 16.1,
+      "fat": 12.8,
+      "grasper": 9.3,
+      "gallbladder": 4.9
+     },
+     "colour_off": 13.5
+    },
+    "film": {
+     "frames": 360,
+     "story": {
+      "overview": 1.0,
+      "retraction": 1.0,
+      "dissection": 1.0,
+      "close view": 1.0
+     },
+     "duct_close_view": 0.0,
+     "duct_frames": 0,
+     "duct_largest_share": 0.0,
+     "brightness_step": 0.035,
+     "largest_jump": 0.051,
+     "burnt_worst_second": 0.002,
+     "classes": [
+      "abdominal_wall",
+      "fat",
+      "gallbladder",
+      "gi_tract",
+      "grasper",
+      "hook",
+      "liver",
+      "liver_ligament"
+     ]
+    },
+    "classes_drawn": [
+     "abdominal_wall",
+     "fat",
+     "gallbladder",
+     "gi_tract",
+     "grasper",
+     "hook",
+     "liver",
+     "liver_ligament"
+    ]
+   }
+  },
+  "gemini-4-carbon-high-1": {
+   "admission": {
+    "images": true,
+    "film": true,
+    "film_errors": [],
+    "film_frames": [
+     360,
+     360
+    ]
+   },
+   "seconds_an_image": 16.2,
+   "film_minutes": 107.6,
+   "version": "card_v1",
+   "points": {
+    "story": 10.0,
+    "duct": 10.0,
+    "steady": 10.0,
+    "exposure": 8.7,
+    "classes": 9.2,
+    "shares": 7.3,
+    "colour": 9.9
+   },
+   "sum": 65.1,
+   "of": 70,
+   "measured": {
+    "stills": {
+     "images": 6,
+     "classes": [
+      "abdominal_wall",
+      "cystic_duct",
+      "fat",
+      "gallbladder",
+      "grasper",
+      "hepatic_vein",
+      "hook",
+      "liver",
+      "liver_ligament"
+     ],
+     "duct_images": 1,
+     "share": {
+      "abdominal_wall": 0.1738,
+      "liver": 0.3995,
+      "gi_tract": 0.0,
+      "fat": 0.0393,
+      "grasper": 0.0099,
+      "connective_tissue": 0.0,
+      "blood": 0.0,
+      "cystic_duct": 0.0007,
+      "hook": 0.0068,
+      "gallbladder": 0.0661,
+      "hepatic_vein": 0.0002,
+      "liver_ligament": 0.0292
+     },
+     "shares_off": 0.272,
+     "colour_distance": {
+      "abdominal_wall": 9.2,
+      "liver": 5.7,
+      "fat": 12.1,
+      "grasper": 22.4,
+      "hook": 25.0,
+      "gallbladder": 4.2
+     },
+     "colour_off": 7.2
+    },
+    "film": {
+     "frames": 360,
+     "story": {
+      "overview": 1.0,
+      "retraction": 1.0,
+      "dissection": 1.0,
+      "close view": 1.0
+     },
+     "duct_close_view": 1.0,
+     "duct_frames": 344,
+     "duct_largest_share": 0.0634,
+     "brightness_step": 0.138,
+     "largest_jump": 0.042,
+     "burnt_worst_second": 0.0219,
+     "classes": [
+      "abdominal_wall",
+      "blood",
+      "connective_tissue",
+      "cystic_duct",
+      "fat",
+      "gallbladder",
+      "grasper",
+      "hepatic_vein",
+      "hook",
+      "liver",
+      "liver_ligament"
+     ]
+    },
+    "classes_drawn": [
+     "abdominal_wall",
+     "blood",
+     "connective_tissue",
+     "cystic_duct",
+     "fat",
+     "gallbladder",
+     "grasper",
+     "hepatic_vein",
+     "hook",
+     "liver",
+     "liver_ligament"
+    ]
+   }
+  },
+  "gemini-4-hydrogen-xhigh-1": {
+   "admission": {
+    "images": true,
+    "film": true,
+    "film_errors": [],
+    "film_frames": [
+     360,
+     360
+    ]
+   },
+   "seconds_an_image": 22.07,
+   "film_minutes": 107.2,
+   "version": "card_v1",
+   "points": {
+    "story": 10.0,
+    "duct": 10.0,
+    "steady": 8.3,
+    "exposure": 10.0,
+    "classes": 10.0,
+    "shares": 7.5,
+    "colour": 10.0
+   },
+   "sum": 65.8,
+   "of": 70,
+   "measured": {
+    "stills": {
+     "images": 6,
+     "classes": [
+      "abdominal_wall",
+      "blood",
+      "connective_tissue",
+      "cystic_duct",
+      "fat",
+      "gallbladder",
+      "gi_tract",
+      "grasper",
+      "hook",
+      "liver",
+      "liver_ligament"
+     ],
+     "duct_images": 1,
+     "share": {
+      "abdominal_wall": 0.093,
+      "liver": 0.386,
+      "gi_tract": 0.0173,
+      "fat": 0.1101,
+      "grasper": 0.0128,
+      "connective_tissue": 0.0014,
+      "blood": 0.0024,
+      "cystic_duct": 0.0002,
+      "hook": 0.0037,
+      "gallbladder": 0.0836,
+      "hepatic_vein": 0.0,
+      "liver_ligament": 0.0052
+     },
+     "shares_off": 0.246,
+     "colour_distance": {
+      "abdominal_wall": 3.1,
+      "liver": 5.1,
+      "gi_tract": 9.1,
+      "fat": 10.2,
+      "grasper": 5.3,
+      "connective_tissue": 2.0,
+      "blood": 5.9,
+      "hook": 15.7,
+      "gallbladder": 5.8
+     },
+     "colour_off": 5.9
+    },
+    "film": {
+     "frames": 360,
+     "story": {
+      "overview": 1.0,
+      "retraction": 1.0,
+      "dissection": 1.0,
+      "close view": 1.0
+     },
+     "duct_close_view": 1.0,
+     "duct_frames": 141,
+     "duct_largest_share": 0.0179,
+     "brightness_step": 0.1,
+     "largest_jump": 0.093,
+     "burnt_worst_second": 0.004,
+     "classes": [
+      "abdominal_wall",
+      "blood",
+      "connective_tissue",
+      "cystic_duct",
+      "fat",
+      "gallbladder",
+      "gi_tract",
+      "grasper",
+      "hepatic_vein",
+      "hook",
+      "liver",
+      "liver_ligament"
+     ]
+    },
+    "classes_drawn": [
+     "abdominal_wall",
+     "blood",
+     "connective_tissue",
+     "cystic_duct",
+     "fat",
+     "gallbladder",
+     "gi_tract",
+     "grasper",
+     "hepatic_vein",
+     "hook",
+     "liver",
+     "liver_ligament"
+    ]
+   }
+  },
+  "glm-5-4-1": {
+   "admission": {
+    "images": true,
+    "film": false,
+    "film_errors": [
+     "dissection: hook in view in 51% of its frames"
+    ],
+    "film_frames": [
+     360,
+     360
+    ]
+   },
+   "seconds_an_image": 30.18,
+   "film_minutes": 286.1,
+   "version": "card_v1",
+   "points": {
+    "story": 9.1,
+    "duct": 3.3,
+    "steady": 0.0,
+    "exposure": 10.0,
+    "classes": 6.7,
+    "shares": 7.5,
+    "colour": 10.0
+   },
+   "sum": 46.6,
+   "of": 70,
+   "measured": {
+    "stills": {
+     "images": 6,
+     "classes": [
+      "abdominal_wall",
+      "connective_tissue",
+      "fat",
+      "gallbladder",
+      "grasper",
+      "hook",
+      "liver"
+     ],
+     "duct_images": 0,
+     "share": {
+      "abdominal_wall": 0.2609,
+      "liver": 0.3945,
+      "gi_tract": 0.0,
+      "fat": 0.0652,
+      "grasper": 0.0153,
+      "connective_tissue": 0.0062,
+      "blood": 0.0,
+      "cystic_duct": 0.0,
+      "hook": 0.0103,
+      "gallbladder": 0.0471,
+      "hepatic_vein": 0.0,
+      "liver_ligament": 0.0
+     },
+     "shares_off": 0.255,
+     "colour_distance": {
+      "abdominal_wall": 3.9,
+      "liver": 2.1,
+      "fat": 9.6,
+      "grasper": 7.5,
+      "connective_tissue": 8.2,
+      "hook": 5.7,
+      "gallbladder": 7.0
+     },
+     "colour_off": 3.8
+    },
+    "film": {
+     "frames": 360,
+     "story": {
+      "overview": 1.0,
+      "retraction": 1.0,
+      "dissection": 0.639,
+      "close view": 1.0
+     },
+     "duct_close_view": 0.333,
+     "duct_frames": 30,
+     "duct_largest_share": 0.016,
+     "brightness_step": 9.431,
+     "largest_jump": 0.473,
+     "burnt_worst_second": 0.0,
+     "classes": [
+      "abdominal_wall",
+      "connective_tissue",
+      "cystic_duct",
+      "fat",
+      "gallbladder",
+      "grasper",
+      "hook",
+      "liver"
+     ]
+    },
+    "classes_drawn": [
+     "abdominal_wall",
+     "connective_tissue",
+     "cystic_duct",
+     "fat",
+     "gallbladder",
+     "grasper",
+     "hook",
+     "liver"
+    ]
+   }
+  },
+  "minimax-m4-2": {
+   "admission": {
+    "images": true,
+    "film": true,
+    "film_errors": [],
+    "film_frames": [
+     360,
+     360
+    ]
+   },
+   "seconds_an_image": 27.33,
+   "film_minutes": 84.8,
+   "version": "card_v1",
+   "points": {
+    "story": 10.0,
+    "duct": 10.0,
+    "steady": 8.2,
+    "exposure": 10.0,
+    "classes": 8.3,
+    "shares": 8.6,
+    "colour": 9.2
+   },
+   "sum": 64.3,
+   "of": 70,
+   "measured": {
+    "stills": {
+     "images": 6,
+     "classes": [
+      "abdominal_wall",
+      "blood",
+      "connective_tissue",
+      "cystic_duct",
+      "fat",
+      "gallbladder",
+      "gi_tract",
+      "grasper",
+      "liver"
+     ],
+     "duct_images": 1,
+     "share": {
+      "abdominal_wall": 0.1246,
+      "liver": 0.2509,
+      "gi_tract": 0.0967,
+      "fat": 0.1496,
+      "grasper": 0.0336,
+      "connective_tissue": 0.0059,
+      "blood": 0.0005,
+      "cystic_duct": 0.0006,
+      "hook": 0.0,
+      "gallbladder": 0.0519,
+      "hepatic_vein": 0.0,
+      "liver_ligament": 0.0
+     },
+     "shares_off": 0.136,
+     "colour_distance": {
+      "abdominal_wall": 11.0,
+      "liver": 5.0,
+      "gi_tract": 14.5,
+      "fat": 11.7,
+      "grasper": 12.4,
+      "connective_tissue": 13.3,
+      "gallbladder": 11.5
+     },
+     "colour_off": 9.6
+    },
+    "film": {
+     "frames": 360,
+     "story": {
+      "overview": 1.0,
+      "retraction": 1.0,
+      "dissection": 1.0,
+      "close view": 1.0
+     },
+     "duct_close_view": 1.0,
+     "duct_frames": 360,
+     "duct_largest_share": 0.0108,
+     "brightness_step": 0.107,
+     "largest_jump": 0.096,
+     "burnt_worst_second": 0.003,
+     "classes": [
+      "abdominal_wall",
+      "blood",
+      "connective_tissue",
+      "cystic_duct",
+      "fat",
+      "gallbladder",
+      "gi_tract",
+      "grasper",
+      "hook",
+      "liver"
+     ]
+    },
+    "classes_drawn": [
+     "abdominal_wall",
+     "blood",
+     "connective_tissue",
+     "cystic_duct",
+     "fat",
+     "gallbladder",
+     "gi_tract",
+     "grasper",
+     "hook",
+     "liver"
+    ]
+   }
+  },
+  "minimax-m4-1": {
+   "admission": {
+    "images": true,
+    "film": true,
+    "film_errors": [],
+    "film_frames": [
+     360,
+     360
+    ]
+   },
+   "seconds_an_image": 19.28,
+   "film_minutes": 107.8,
+   "version": "card_v1",
+   "points": {
+    "story": 10.0,
+    "duct": 8.8,
+    "steady": 8.4,
+    "exposure": 10.0,
+    "classes": 9.2,
+    "shares": 8.5,
+    "colour": 10.0
+   },
+   "sum": 64.9,
+   "of": 70,
+   "measured": {
+    "stills": {
+     "images": 6,
+     "classes": [
+      "abdominal_wall",
+      "connective_tissue",
+      "cystic_duct",
+      "fat",
+      "gallbladder",
+      "gi_tract",
+      "grasper",
+      "hook",
+      "liver"
+     ],
+     "duct_images": 1,
+     "share": {
+      "abdominal_wall": 0.0956,
+      "liver": 0.2965,
+      "gi_tract": 0.0154,
+      "fat": 0.1573,
+      "grasper": 0.0319,
+      "connective_tissue": 0.0017,
+      "blood": 0.0,
+      "cystic_duct": 0.001,
+      "hook": 0.0057,
+      "gallbladder": 0.0607,
+      "hepatic_vein": 0.0,
+      "liver_ligament": 0.0
+     },
+     "shares_off": 0.149,
+     "colour_distance": {
+      "abdominal_wall": 2.2,
+      "liver": 0.7,
+      "gi_tract": 2.8,
+      "fat": 1.4,
+      "grasper": 1.8,
+      "connective_tissue": 2.4,
+      "cystic_duct": 1.3,
+      "hook": 1.8,
+      "gallbladder": 2.9
+     },
+     "colour_off": 1.4
+    },
+    "film": {
+     "frames": 360,
+     "story": {
+      "overview": 1.0,
+      "retraction": 1.0,
+      "dissection": 1.0,
+      "close view": 1.0
+     },
+     "duct_close_view": 0.883,
+     "duct_frames": 212,
+     "duct_largest_share": 0.01,
+     "brightness_step": 0.108,
+     "largest_jump": 0.089,
+     "burnt_worst_second": 0.0037,
+     "classes": [
+      "abdominal_wall",
+      "connective_tissue",
+      "cystic_duct",
+      "fat",
+      "gallbladder",
+      "gi_tract",
+      "grasper",
+      "hepatic_vein",
+      "hook",
+      "liver",
+      "liver_ligament"
+     ]
+    },
+    "classes_drawn": [
+     "abdominal_wall",
+     "connective_tissue",
+     "cystic_duct",
+     "fat",
+     "gallbladder",
+     "gi_tract",
+     "grasper",
+     "hepatic_vein",
+     "hook",
+     "liver",
+     "liver_ligament"
+    ]
+   }
+  },
+  "qwen4-max-1": {
+   "admission": {
+    "images": true,
+    "film": true,
+    "film_errors": [],
+    "film_frames": [
+     360,
+     360
+    ]
+   },
+   "seconds_an_image": 22.43,
+   "film_minutes": 204.4,
+   "version": "card_v1",
+   "points": {
+    "story": 10.0,
+    "duct": 0.0,
+    "steady": 9.3,
+    "exposure": 9.0,
+    "classes": 8.3,
+    "shares": 7.8,
+    "colour": 10.0
+   },
+   "sum": 54.4,
+   "of": 70,
+   "measured": {
+    "stills": {
+     "images": 6,
+     "classes": [
+      "abdominal_wall",
+      "blood",
+      "connective_tissue",
+      "fat",
+      "gallbladder",
+      "gi_tract",
+      "grasper",
+      "hook",
+      "liver",
+      "liver_ligament"
+     ],
+     "duct_images": 0,
+     "share": {
+      "abdominal_wall": 0.3146,
+      "liver": 0.2058,
+      "gi_tract": 0.042,
+      "fat": 0.1284,
+      "grasper": 0.0067,
+      "connective_tissue": 0.0005,
+      "blood": 0.0002,
+      "cystic_duct": 0.0,
+      "hook": 0.0005,
+      "gallbladder": 0.0212,
+      "hepatic_vein": 0.0,
+      "liver_ligament": 0.0004
+     },
+     "shares_off": 0.218,
+     "colour_distance": {
+      "abdominal_wall": 2.5,
+      "liver": 1.6,
+      "gi_tract": 3.4,
+      "fat": 6.8,
+      "grasper": 6.6,
+      "gallbladder": 4.6
+     },
+     "colour_off": 3.2
+    },
+    "film": {
+     "frames": 360,
+     "story": {
+      "overview": 1.0,
+      "retraction": 1.0,
+      "dissection": 1.0,
+      "close view": 1.0
+     },
+     "duct_close_view": 0.0,
+     "duct_frames": 0,
+     "duct_largest_share": 0.0,
+     "brightness_step": 0.042,
+     "largest_jump": 0.067,
+     "burnt_worst_second": 0.0188,
+     "classes": [
+      "abdominal_wall",
+      "blood",
+      "connective_tissue",
+      "fat",
+      "gallbladder",
+      "gi_tract",
+      "grasper",
+      "hook",
+      "liver"
+     ]
+    },
+    "classes_drawn": [
+     "abdominal_wall",
+     "blood",
+     "connective_tissue",
+     "fat",
+     "gallbladder",
+     "gi_tract",
+     "grasper",
+     "hook",
+     "liver",
+     "liver_ligament"
+    ]
+   }
+  },
+  "gemini-4-neon-high-1": {
+   "admission": {
+    "images": true,
+    "film": true,
+    "film_errors": [],
+    "film_frames": [
+     360,
+     360
+    ]
+   },
+   "seconds_an_image": 5.67,
+   "film_minutes": 27.1,
+   "version": "card_v1",
+   "points": {
+    "story": 10.0,
+    "duct": 10.0,
+    "steady": 10.0,
+    "exposure": 10.0,
+    "classes": 10.0,
+    "shares": 8.3,
+    "colour": 10.0
+   },
+   "sum": 68.3,
+   "of": 70,
+   "measured": {
+    "stills": {
+     "images": 6,
+     "classes": [
+      "abdominal_wall",
+      "blood",
+      "connective_tissue",
+      "cystic_duct",
+      "fat",
+      "gallbladder",
+      "gi_tract",
+      "grasper",
+      "hook",
+      "liver",
+      "liver_ligament"
+     ],
+     "duct_images": 1,
+     "share": {
+      "abdominal_wall": 0.1219,
+      "liver": 0.3335,
+      "gi_tract": 0.0462,
+      "fat": 0.1534,
+      "grasper": 0.0223,
+      "connective_tissue": 0.0046,
+      "blood": 0.0003,
+      "cystic_duct": 0.001,
+      "hook": 0.0036,
+      "gallbladder": 0.0485,
+      "hepatic_vein": 0.0,
+      "liver_ligament": 0.0062
+     },
+     "shares_off": 0.169,
+     "colour_distance": {
+      "abdominal_wall": 8.8,
+      "liver": 2.2,
+      "gi_tract": 5.1,
+      "fat": 4.2,
+      "grasper": 11.8,
+      "connective_tissue": 12.3,
+      "cystic_duct": 12.9,
+      "hook": 22.0,
+      "gallbladder": 4.2
+     },
+     "colour_off": 4.5
+    },
+    "film": {
+     "frames": 360,
+     "story": {
+      "overview": 1.0,
+      "retraction": 1.0,
+      "dissection": 1.0,
+      "close view": 1.0
+     },
+     "duct_close_view": 1.0,
+     "duct_frames": 250,
+     "duct_largest_share": 0.0305,
+     "brightness_step": 0.086,
+     "largest_jump": 0.023,
+     "burnt_worst_second": 0.0057,
+     "classes": [
+      "abdominal_wall",
+      "blood",
+      "connective_tissue",
+      "cystic_duct",
+      "fat",
+      "gallbladder",
+      "gi_tract",
+      "grasper",
+      "hepatic_vein",
+      "hook",
+      "liver"
+     ]
+    },
+    "classes_drawn": [
+     "abdominal_wall",
+     "blood",
+     "connective_tissue",
+     "cystic_duct",
+     "fat",
+     "gallbladder",
+     "gi_tract",
+     "grasper",
+     "hepatic_vein",
+     "hook",
+     "liver",
+     "liver_ligament"
+    ]
+   }
+  }
+ }
+}
